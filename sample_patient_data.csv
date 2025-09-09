@@ -1,0 +1,6 @@
+patient_nbr,time_in_hospital,num_lab_procedures,num_procedures,num_medications,number_diagnoses,insulin,metformin,glipizide,glyburide,diabetesMed,change,race,gender,admission_type_id,discharge_disposition_id,admission_source_id,diag_1,diag_2,diag_3,number_emergency,number_outpatient,number_inpatient
+1,3,45,0,10,5,1,0,0,0,1,No,Caucasian,M,1,1,1,401,414,428,0,0,0
+1,5,60,1,12,7,1,1,0,0,1,Steady,AfricanAmerican,F,2,1,7,250,414,786,1,0,1
+2,4,30,0,8,4,0,1,0,0,1,No,Asian,F,1,1,1,276,250,414,0,1,0
+3,6,70,2,15,6,1,1,1,0,1,Down,Hispanic,M,3,3,2,427,250,401,0,1,0
+4,2,25,0,5,3,0,0,0,0,0,No,Other,F,1,1,1,786,428,250,0,0,0
